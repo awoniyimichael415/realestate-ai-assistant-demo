@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global defaults */
+body {
+  @apply bg-gray-50 text-gray-800 font-sans antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  @apply text-blue-600 hover:underline;
+}
